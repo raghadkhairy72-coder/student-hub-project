@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Student Hub - a university student guide: study planner and learning resources." />
+  <title>Student Hub - Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header and navigation (same on every page; mobile menu uses a CSS-only checkbox) -->
+  <div class="header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Student<span>Hub</span></a>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn">Menu</label>
+      <div class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="planner.html" class="active">Study Planner</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="page-title">
+      <div class="container">
+        <h1>Study Planner</h1>
+        <p>A sample timetable and reminders. The timetable is an example; deadlines are saved.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <h2>Sample weekly timetable</h2>
+        <p class="section-intro">Colour shows the type of session.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Time</th><th scope="col">Sunday</th><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th><th scope="col">Thursday</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">9:00 - 11:00</th><td class="lecture">Web Programming</td><td class="lecture">Networks</td><td class="lecture">Web Programming</td><td class="lecture">Mathematics</td><td class="study">Self-study</td></tr>
+            <tr><th scope="row">11:00 - 13:00</th><td class="lecture">Mathematics</td><td class="lecture">English</td><td class="lecture">Networks</td><td class="lecture">English</td><td class="lab">Lab session</td></tr>
+            <tr><th scope="row">14:00 - 16:00</th><td class="study">Revision</td><td class="study">Assignment work</td><td class="study">Revision</td><td class="study">Assignment work</td><td class="study">Weekly review</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="legend"><span class="l1">Lecture</span> <span class="l2">Lab</span> <span class="l3">Self-study</span></p>
+      </div>
+    </div>
+
+    <div class="section" id="reminders">
+      <div class="container">
+        <h2>Deadlines</h2>
+        <p class="section-intro">Saved in the database.</p>
+        <ul class="reminders" id="deadline-list"><li>Loading...</li></ul>
+        <form id="deadline-form" action="api.php?action=add" method="post">
+          <div class="field"><label for="title">Deadline title</label><input type="text" id="title" name="title" /><span class="error" id="title-error"></span></div>
+          <div class="field"><label for="due_date">Due date (YYYY-MM-DD)</label><input type="text" id="due_date" name="due_date" /><span class="error" id="due_date-error"></span></div>
+          <div><button class="btn" type="submit">Add deadline</button></div>
+        </form>
+        <p class="note" id="status"></p>
+      </div>
+    </div>
+
+    <div class="section" id="tips">
+      <div class="container">
+        <h2>Study tips</h2>
+        <p class="section-intro">Small habits that make a big difference.</p>
+        <div class="tip-box">
+          <ul>
+            <li>Study in 25-minute blocks with 5-minute breaks.</li>
+            <li>Start with the hardest subject while your energy is high.</li>
+            <li>Write down deadlines the day you receive them.</li>
+            <li>Review your notes within 24 hours of each class.</li>
+            <li>Sleep well before exams instead of studying all night.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <div class="container">
+      <p><a href="index.html">Back to Home</a></p>
+      <p>Student Hub &#169; 2026 | Raghad Ahmed (ID 320250091) | Web &amp; Network</p>
+      <p>An educational project, not an official university service.</p>
+    </div>
+  </div>
+  <script type="text/javascript" src="app.js"></script>
+</body>
+</html>
